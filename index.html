@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sulaf Hussain</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(15,23,42,.8);
+    backdrop-filter:blur(12px);
+    z-index:100;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero h1 span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:14px 32px;
+    background:#38bdf8;
+    color:#08111f;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(56,189,248,.4);
+}
+
+section{
+    padding:90px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:2.3rem;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:18px;
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#24354f;
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.skill{
+    background:#1e293b;
+    padding:12px 22px;
+    border-radius:50px;
+}
+
+footer{
+    text-align:center;
+    padding:35px;
+    color:#94a3b8;
+}
+
+.glow{
+    position:fixed;
+    width:350px;
+    height:350px;
+    background:#38bdf8;
+    filter:blur(180px);
+    opacity:.15;
+    top:-100px;
+    right:-100px;
+    z-index:-1;
+}
+</style>
+
+</head>
+<body>
+
+<div class="glow"></div>
+
+<nav>
+<h2>Sulaf</h2>
+
+<div>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Hi, I'm <span>Sulaf Hussain</span></h1>
+
+<p>
+Student, lifelong learner, and technology enthusiast.
+I enjoy building creative school projects, learning new concepts,
+and turning ideas into clean, simple websites.
+Every project helps me improve my skills and explore something new.
+</p>
+
+<a class="btn" href="https://github.com/sulafhussain" target="_blank">
+Visit My GitHub
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🎓 Student</h3>
+<p>
+Always learning and challenging myself with new subjects, from science to technology.
+</p>
+</div>
+
+<div class="card">
+<h3>💡 Creative</h3>
+<p>
+I like making presentations, websites, and projects that look unique instead of ordinary.
+</p>
+</div>
+
+<div class="card">
+<h3>🚀 Future Goals</h3>
+<p>
+Continue improving my programming and design skills while building projects I'm proud of.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>School Presentations</h3>
+<p>
+Designed engaging presentations covering technology, business, sociology, and science topics.
+</p>
+</div>
+
+<div class="card">
+<h3>Learning HTML & CSS</h3>
+<p>
+Experimenting with responsive web design and modern interfaces through personal projects.
+</p>
+</div>
+
+<div class="card">
+<h3>More Coming Soon...</h3>
+<p>
+This portfolio will continue growing with future projects and ideas.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">GitHub</div>
+<div class="skill">Presentations</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Learning</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+Designed by Sulaf Hussain • © 2026
+</p>
+
+</footer>
+
+</body>
+</html>
